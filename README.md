@@ -20,15 +20,6 @@ Perfect for:
 
 ---
 
-## 🚀 Live Demo (Replace This)
-If you deployed this using Apps Script:
-
-```text
-https://script.google.com/macros/s/xyz123/exec
-```
-
----
-
 ## ✨ Features
 
 ### 🔸 Document Selection
